@@ -1,0 +1,13 @@
+aioesphomeapi==43.13.0
+aiohappyeyeballs==2.6.1
+async_interrupt==1.2.2
+cffi==2.0.0
+chacha20poly1305-reuseable==0.13.2
+cryptography==46.0.3
+ifaddr==0.2.0
+noiseprotocol==0.3.1
+protobuf==6.33.4
+pycparser==2.23
+python-dotenv==1.2.1
+tzlocal==5.3.1
+zeroconf==0.148.0
